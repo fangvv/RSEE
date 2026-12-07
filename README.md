@@ -10,6 +10,12 @@ Given the explosive growth in video content generation, there is a rising demand
 
 This work was published by Big Data Mining and Analytics. Click [here](https://www.sciopen.com/article/10.26599/BDMA.2024.9020093) for our paper.
 
+<p align="center">
+  <img src="Overview.png" alt="RSEE Overview" width="100%">
+  <br>
+  <img src="Comparision.png" alt="RSEE Comparison" width="100%">
+</p>
+
 ## Required software
 
 - PyTorch (>= 1.7)
