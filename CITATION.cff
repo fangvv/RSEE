@@ -15,7 +15,7 @@ authors:
     given-names: "Naixue"
 repository-code: "https://github.com/fangvv/RSEE"
 url: "https://fangvv.github.io/RSEE/"
-license: "Apache-2.0"
+license: "LicenseRef-MITNC-1.1"
 preferred-citation:
   type: "article"
   title: "Joint Adaptive Resolution Selection and Conditional Early Exiting for Efficient Video Recognition on Edge Devices"
